@@ -55,17 +55,6 @@ npm run dev
 
 Frontend runs at `http://localhost:5173`
 
-## API Endpoints
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/api/auth/signup` | Create account |
-| POST | `/api/auth/login` | Login and get JWT |
-| GET | `/api/expenses` | List expenses |
-| POST | `/api/expenses` | Create expense |
-| PUT | `/api/expenses/:id` | Update expense |
-| DELETE | `/api/expenses/:id` | Delete expense |
-| GET | `/api/expenses/summary` | Category totals for chart |
 
 ## Environment Variables
 
@@ -84,29 +73,3 @@ FRONTEND_URL=http://localhost:5173
 VITE_API_URL=http://localhost:5000/api
 ```
 
-## Usage
-
-1. Open `http://localhost:5173`
-2. Sign up with email and password
-3. Login
-4. Add expenses from the Expenses page
-5. Sort columns by clicking headers
-6. View the pie chart on the Dashboard page
-
-## Git Upload
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: full-stack expense tracker"
-git branch -M main
-git remote add origin <your-repo-url>
-git push -u origin main
-```
-
-## Notes
-
-- SQLite database file is created automatically in `data/expense_tracker.db`
-- Each user only sees their own expenses
-- Passwords are hashed with bcrypt
-- Protected API routes require a valid JWT token
